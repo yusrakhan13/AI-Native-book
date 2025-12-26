@@ -1,0 +1,24 @@
+# System
+Desktop/
+Documents/
+Downloads/
+Music/
+Videos/
+Pictures/
+OneDrive/
+NTUSER*
+*.lock
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+
+# Excel temp
+~$*.xlsx
